@@ -15,7 +15,7 @@ FLOOR_WORDS = {
     3: ["third", "3rd", "teesri", "tisri", "teesra", "तीसरी", "तीसरा"],
     4: ["fourth", "4th", "chauthi", "chothi", "chautha", "चौथी", "चौथा"],
     5: ["fifth", "5th", "paanchvi", "panchvi", "पांचवी", "पाँचवीं", "पांचवीं"],
-        6: ["sixth", "6th", "chhathi", "छठी"],
+    6: ["sixth", "6th", "chhathi", "छठी"],
     7: ["seventh", "7th", "saatvi", "सातवीं"],
 }
 FLOOR_NOUN = r"(?:floor|manzil|manjil|mala|मंज़िल|मंजिल|माला|फ्लोर)"
