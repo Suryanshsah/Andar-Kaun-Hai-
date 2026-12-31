@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Rescue screen: Andar Kaun Hai?</title>
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+<div class="demo">Demo only. In a real emergency call 112.</div>
+<form id="login" class="login stack">
+  <h1>Rescue screen</h1>
+  <label>Rescue PIN<input id="pin" type="password" autocomplete="off" required></label>
+  <p id="pinError" class="error" role="alert"></p>
+  <button class="main">Open</button>
+  <p class="soft">The PIN is printed in the terminal when the demo starts.</p>
+</form>
+<div id="app" hidden>
+  <header class="top">
+    <h1>Andar Kaun Hai? Rescue screen</h1>
+    <div class="row"><select id="reports" aria-label="Report"></select><button id="sample">Load sample answers</button></div>
+  </header>
+  <div id="duplicates"></div>
+  <p id="empty" class="login soft">No reports yet. Load the sample answers, or open the main page on a phone and start a report.</p>
+  <div id="board" class="board">
+    <div class="column">
+      <section class="panel"><div id="numbers" class="numbers" aria-live="polite"></div></section>
+      <section class="panel">
+        <h2 id="title"></h2>
+        <div class="scroll"><table id="building" class="building"></table></div>
+        <div class="key"><span style="--c:var(--red)">Likely inside</span><span style="--c:var(--orange)">Answers clash, or said to have left</span><span style="--c:var(--wash)">No report yet. Still search here</span></div>
+        <p class="soft" style="margin-top:12px">Shows the last known room, not the place under the rubble. This guides rescuers and does not replace them.</p>
+      </section>
+      <section class="panel qr"><img id="qr" alt="QR code for this building"><div><h2>Ask people to scan this</h2><a id="link"></a><p id="joined" class="soft"></p></div></section>
+    </div>
+    <div class="column">
+      <section class="panel"><h2>Search first</h2><ol id="order" class="order"></ol></section>
+      <section class="panel"><h2>People</h2><div id="people"></div></section>
+    </div>
+  </div>
+</div>
+<script src="/static/rescue.js"></script>
+</body>
+</html>
