@@ -12,6 +12,8 @@ class JoinTest(unittest.TestCase):
         self.assertTrue(same_name("Raahul Sharma", "rahul"))
         self.assertTrue(same_name("Pooja", "Puja"))
         self.assertFalse(same_name("Rahul", "Rohan"))
+        self.assertFalse(same_name("Rohit", "Mohit"))
+        self.assertFalse(same_name("Ramesh", "Rajesh"))
         self.assertFalse(same_name("Rahul Sharma", "Rahul Verma"))
 
     def test_same_person_counts_once(self):

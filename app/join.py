@@ -48,7 +48,7 @@ def same_name(a, b):
     x, y = sound(a).split(), sound(b).split()
     if not x or not y:
         return False
-    close = lambda p, q: SequenceMatcher(None, p, q).ratio() >= 0.8
+    close = lambda p, q: p[0] == q[0] and SequenceMatcher(None, p, q).ratio() >= 0.85
     if not close(x[0], y[0]):
         return False
     return len(x) == 1 or len(y) == 1 or close(x[-1], y[-1])
