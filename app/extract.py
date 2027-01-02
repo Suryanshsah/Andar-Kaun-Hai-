@@ -59,7 +59,7 @@ NO = r"^\s*(?:no|nope|nahi|nahin|na)\b|^\s*नहीं"
 SELF = r"\b(?:i saw|myself|maine dekha|khud)\b|मैंने\s+देखा|खुद"
 HEARD = r"\b(?:heard|told me|someone said|kisi ne|suna)\b|किसी\s+ने|सुना"
 
-STOP = set("""a an the is was were are be been am i me my mine we our he she they his her their him them it its this that there here
+STOP = set("""two three four five a an the is was were are be been am i me my mine we our he she they his her their him them it its this that there here
 in on at to of from for with by near and or but not no yes ok okay please sir madam ji lives live lived stays stay staying resident room flat floor
 number no. who what when where someone somebody person people man woman boy girl name named called last saw seen see think know dont don't
 inside outside out asleep sleeping trapped stuck went left came come gone got has had have did didn't today yesterday morning night evening afternoon

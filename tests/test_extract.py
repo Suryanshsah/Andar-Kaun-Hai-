@@ -26,6 +26,7 @@ class ExtractTest(unittest.TestCase):
         self.check("She has not come out", state="in", name=None)
         self.check("He is on the left side of the ground floor", state=None, floor=0)
         self.check("4 people in room 301", count=4, room="301", name=None)
+        self.check("Two people are in 304", count=2, room="304", name=None)
         self.check("room 1203", room="1203", floor=12)
 
     def test_short_replies(self):
